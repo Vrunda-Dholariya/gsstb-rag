@@ -1,0 +1,7 @@
+streamlit
+pypdf
+sentence-transformers
+chromadb
+groq
+python-dotenv
+rank-bm25

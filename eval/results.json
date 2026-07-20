@@ -1,0 +1,292 @@
+[
+  {
+    "id": 1,
+    "question": "What is photosynthesis?",
+    "answerable": true,
+    "answer": "Photosynthesis is the process by which plants manufacture their food in sunlight. \n\nSources: Std9_Science.pdf (page 153)",
+    "refused": false,
+    "retrieved_sources": [
+      "Std12_ChemistryPart1.pdf",
+      "Std9_Science.pdf"
+    ],
+    "citations_valid": true,
+    "retrieval_hit": true
+  },
+  {
+    "id": 2,
+    "question": "State the universal law of gravitation.",
+    "answerable": true,
+    "answer": "The universal law of gravitation states that the force of attraction between any two objects is proportional to the product of their masses and inversely proportional to the square of the distance between them. This can be expressed as F ∝ M × m / d^2, or F = G × M × m / d^2, where G is the universal gravitational constant.\n\nSources: Std9_Science.pdf (page 112), Std11_PhysicsPart1.pdf (page 156)",
+    "refused": false,
+    "retrieved_sources": [
+      "Std11_PhysicsPart1.pdf",
+      "Std9_Science.pdf"
+    ],
+    "citations_valid": true,
+    "retrieval_hit": true
+  },
+  {
+    "id": 3,
+    "question": "What is Newton's second law of motion?",
+    "answerable": true,
+    "answer": "Newton's second law of motion states that the rate of change of momentum of a body is proportional to the applied force and takes place in the direction in which the force acts. This can be expressed as d(p)/dt = F, where F is the net external force on the body and p is its momentum. In simpler terms, it relates the net external force to the acceleration of the body.\n\nSources: Std11_PhysicsPart1.pdf (page 83), Std11_PhysicsPart1.pdf (page 70)",
+    "refused": false,
+    "retrieved_sources": [
+      "Std11_PhysicsPart1.pdf"
+    ],
+    "citations_valid": true,
+    "retrieval_hit": true
+  },
+  {
+    "id": 4,
+    "question": "What are plant tissues?",
+    "answerable": true,
+    "answer": "Plant tissues are of two main types – meristematic and permanent. Meristematic tissue is the dividing tissue present in the growing regions of the plant. Permanent tissues are derived from meristematic tissue once they lose the ability to divide. They are classified as simple and complex tissues. Simple tissues include parenchyma, collenchyma, and sclerenchyma, while complex tissues include xylem and phloem.\n\nSources: Std9_Science.pdf (page 80)",
+    "refused": false,
+    "retrieved_sources": [
+      "Std9_Science.pdf"
+    ],
+    "citations_valid": true,
+    "retrieval_hit": true
+  },
+  {
+    "id": 5,
+    "question": "How is sound produced and how does it travel?",
+    "answerable": true,
+    "answer": "Sound is produced by vibrating objects. When an object vibrates, it sets the particles of the medium around it vibrating, creating a series of compressions and rarefactions in the medium. The particles of the medium do not travel all the way from the source to the listener, but rather, they transfer their energy to neighboring particles, allowing the sound wave to propagate through the medium. This medium can be solid, liquid, or gas. The sound wave then travels from the point of generation to the listener, allowing us to hear the sound.\n\nSources: Std9_Science.pdf (page 139), Std9_Science.pdf (page 143)",
+    "refused": false,
+    "retrieved_sources": [
+      "Std9_Science.pdf"
+    ],
+    "citations_valid": true,
+    "retrieval_hit": true
+  },
+  {
+    "id": 6,
+    "question": "What is a quadratic equation?",
+    "answerable": true,
+    "answer": "A quadratic equation in the variable x is an equation of the form ax2 + bx + c = 0, where a, b, c are real numbers, and a ≠ 0.\n\nSources: Std10_Maths.pdf (page 54), Std10_Maths.pdf (page 62)",
+    "refused": false,
+    "retrieved_sources": [
+      "Std10_Maths.pdf"
+    ],
+    "citations_valid": true,
+    "retrieval_hit": true
+  },
+  {
+    "id": 7,
+    "question": "How is the probability of an event defined?",
+    "answerable": true,
+    "answer": "The probability of an event E, written as P(E), is defined as the number of outcomes favorable to E divided by the number of all possible outcomes of the experiment, where we assume that the outcomes of the experiment are equally likely. This can be expressed as:\n\nP(E) = Number of outcomes favorable to E\n       Number of all possible outcomes of the experiment\n\nSources: Std10_Maths.pdf (page 218), Std10_Maths.pdf (page 232)",
+    "refused": false,
+    "retrieved_sources": [
+      "Std10_Maths.pdf"
+    ],
+    "citations_valid": true,
+    "retrieval_hit": true
+  },
+  {
+    "id": 8,
+    "question": "What are trigonometric ratios?",
+    "answerable": true,
+    "answer": "Trigonometric ratios are certain ratios involving the sides of a right triangle, defined as follows:\n- sine of ∠ A = side opposite to angle A / hypotenuse\n- cosine of ∠ A = side adjacent to angle A / hypotenuse\n- tangent of ∠ A = side opposite to angle A / side adjacent to angle A\n- cosecant of ∠ A = hypotenuse / side opposite to angle A\n- secant of ∠ A = hypotenuse / side adjacent to angle A\n- cotangent of ∠ A = side adjacent to angle A / side opposite to angle A\n\nThese ratios are abbreviated as sin A, cos A, tan A, cosec A, sec A, and cot A respectively.\n\nSources: Std10_Maths.pdf (page 130)",
+    "refused": false,
+    "retrieved_sources": [
+      "Std10_Maths.pdf"
+    ],
+    "citations_valid": true,
+    "retrieval_hit": true
+  },
+  {
+    "id": 9,
+    "question": "What is a polynomial?",
+    "answerable": true,
+    "answer": "The provided textbook excerpts do not give a direct definition of a polynomial. However, they do provide information about different types of polynomials, such as linear, quadratic, and cubic polynomials, and their general forms.\n\nSources: Std10_Maths.pdf (page 25), Std10_Maths.pdf (page 26)",
+    "refused": false,
+    "retrieved_sources": [
+      "Std10_Maths.pdf"
+    ],
+    "citations_valid": true,
+    "retrieval_hit": true
+  },
+  {
+    "id": 10,
+    "question": "What is an arithmetic progression?",
+    "answerable": true,
+    "answer": "An arithmetic progression (AP) is a list of numbers in which each term is obtained by adding a fixed number to the preceding term, except the first term. This fixed number is called the common difference.\n\nSources: Std10_Maths.pdf (page 66), Std10_Maths.pdf (page 87)",
+    "refused": false,
+    "retrieved_sources": [
+      "Std10_Maths.pdf"
+    ],
+    "citations_valid": true,
+    "retrieval_hit": true
+  },
+  {
+    "id": 11,
+    "question": "What is the first law of thermodynamics?",
+    "answerable": true,
+    "answer": "The first law of thermodynamics is the principle of conservation of energy. It states that the energy (∆Q) supplied to a system goes partly to increase the internal energy of the system (∆U) and the rest in work on the environment (∆W). This can be expressed by the equation ∆Q = ∆U + ∆W, which means that the total heat absorbed equals the change in internal energy plus the work done by the system.\n\nSources: Std11_PhysicsPart2.pdf (page 86), Std11_PhysicsPart2.pdf (page 80)",
+    "refused": false,
+    "retrieved_sources": [
+      "Std11_PhysicsPart2.pdf"
+    ],
+    "citations_valid": true,
+    "retrieval_hit": true
+  },
+  {
+    "id": 12,
+    "question": "What is simple harmonic motion?",
+    "answerable": true,
+    "answer": "Simple harmonic motion (SHM) is a type of oscillatory motion where the displacement x of a particle from the origin varies with time as a sinusoidal function. It can be expressed in the form x(t) = A cos (ωt + φ), where A, ω, and φ are constants. This means that the particle oscillates back and forth about a fixed point, with its displacement varying sinusoidally with time.\n\nSources: Std11_PhysicsPart2.pdf (page 112), Std11_PhysicsPart2.pdf (page 123)",
+    "refused": false,
+    "retrieved_sources": [
+      "Std11_PhysicsPart2.pdf"
+    ],
+    "citations_valid": true,
+    "retrieval_hit": true
+  },
+  {
+    "id": 13,
+    "question": "What is the kinetic theory of gases?",
+    "answerable": true,
+    "answer": "The kinetic theory of gases explains the behavior of gases based on the idea that the gas consists of rapidly moving atoms or molecules. It was developed in the nineteenth century by Maxwell, Boltzmann, and others. The theory gives a molecular interpretation of pressure and temperature of a gas and is consistent with gas laws and Avogadro's hypothesis. It also relates measurable properties of gases, such as viscosity, conduction, and diffusion, with molecular parameters, yielding estimates of molecular sizes and masses.\n\nSources: Std11_PhysicsPart2.pdf (page 94), Std11_PhysicsPart2.pdf (page 105), Std11_PhysicsPart2.pdf (page 98)",
+    "refused": false,
+    "retrieved_sources": [
+      "Std11_PhysicsPart2.pdf"
+    ],
+    "citations_valid": true,
+    "retrieval_hit": true
+  },
+  {
+    "id": 14,
+    "question": "What is an electrochemical cell?",
+    "answerable": true,
+    "answer": "An electrochemical cell consists of two metallic electrodes dipping in electrolytic solution(s). It is a device that converts chemical energy into electrical energy or vice versa. There are two types of electrochemical cells: galvanic cells, which convert chemical energy into electrical energy, and electrolytic cells, which use electrical energy to carry out a chemical reaction.\n\nSources: Std12_ChemistryPart1.pdf (page 72), Std12_ChemistryPart1.pdf (page 47), Std12_ChemistryPart1.pdf (page 45)",
+    "refused": false,
+    "retrieved_sources": [
+      "Std12_ChemistryPart1.pdf"
+    ],
+    "citations_valid": true,
+    "retrieval_hit": true
+  },
+  {
+    "id": 15,
+    "question": "What are coordination compounds?",
+    "answerable": true,
+    "answer": "Coordination compounds are compounds in which the metal atoms are bound to a number of anions or neutral molecules by sharing of electrons. In modern terminology, such compounds are called coordination compounds, and they have a large number of applications in electroplating, textile dyeing, medicinal chemistry, and as vital components of biological systems.\n\nSources: Std12_ChemistryPart1.pdf (page 132)",
+    "refused": false,
+    "retrieved_sources": [
+      "Std12_ChemistryPart1.pdf"
+    ],
+    "citations_valid": true,
+    "retrieval_hit": true
+  },
+  {
+    "id": 16,
+    "question": "What are haloalkanes?",
+    "answerable": true,
+    "answer": "Haloalkanes are compounds that contain a halogen atom bonded to an alkyl group (R). They form a homologous series represented by C nH2n+1X. They can be further classified as primary, secondary, or tertiary according to the nature of the carbon atom to which the halogen is attached.\n\nSources: Std12_ChemistryPart2.pdf (page 16)",
+    "refused": false,
+    "retrieved_sources": [
+      "Std12_ChemistryPart2.pdf"
+    ],
+    "citations_valid": true,
+    "retrieval_hit": true
+  },
+  {
+    "id": 17,
+    "question": "What are polymers?",
+    "answerable": true,
+    "answer": "The provided textbook excerpts do not contain a direct definition of polymers. However, they do mention specific types of polymers, such as polyacetylene, polyaniline, polypyrrole, and polythiophene, which are described as organic conducting polymers. These polymers have properties like metals and are composed of elements like carbon, hydrogen, and occasionally nitrogen, oxygen, or sulfur.\n\nSources: Std12_ChemistryPart1.pdf (page 56)",
+    "refused": false,
+    "retrieved_sources": [
+      "Std12_ChemistryPart1.pdf",
+      "Std12_ChemistryPart2.pdf",
+      "Std9_Science.pdf"
+    ],
+    "citations_valid": true,
+    "retrieval_hit": true
+  },
+  {
+    "id": 18,
+    "question": "How are alcohols classified?",
+    "answerable": true,
+    "answer": "Alcohols are classified as mono-, di-, tri- or polyhydric compounds depending on whether they contain one, two, three or many hydroxyl groups respectively in their structures. Monohydric alcohols can be further classified according to the hybridisation of the carbon atom to which the hydroxyl group is attached. They can be primary, secondary, or tertiary alcohols, depending on the type of carbon atom the hydroxyl group is attached to. Additionally, alcohols can be classified as allylic or benzylic alcohols, depending on the presence of a carbon-carbon double bond or an aromatic ring adjacent to the carbon atom with the hydroxyl group.\n\nSources: Std12_ChemistryPart2.pdf (page 50)",
+    "refused": false,
+    "retrieved_sources": [
+      "Std12_ChemistryPart2.pdf"
+    ],
+    "citations_valid": true,
+    "retrieval_hit": true
+  },
+  {
+    "id": 19,
+    "question": "What is Ohm's Law?",
+    "answerable": false,
+    "answer": "I could not find this information in the provided textbooks.\n\nSources:",
+    "refused": true,
+    "retrieved_sources": [
+      "Std12_ChemistryPart1.pdf"
+    ],
+    "citations_valid": true,
+    "retrieval_hit": null
+  },
+  {
+    "id": 20,
+    "question": "Who won the FIFA World Cup in 2022?",
+    "answerable": false,
+    "answer": "I could not find this information in the provided textbooks.\nSources:",
+    "refused": true,
+    "retrieved_sources": [
+      "Std10_Maths.pdf",
+      "Std12_ChemistryPart1.pdf",
+      "Std9_Science.pdf"
+    ],
+    "citations_valid": true,
+    "retrieval_hit": null
+  },
+  {
+    "id": 21,
+    "question": "What is the capital of France?",
+    "answerable": false,
+    "answer": "I could not find this information in the provided textbooks.\nSources:",
+    "refused": true,
+    "retrieved_sources": [
+      "Std10_Maths.pdf",
+      "Std11_PhysicsPart1.pdf",
+      "Std12_ChemistryPart1.pdf",
+      "Std9_Science.pdf"
+    ],
+    "citations_valid": true,
+    "retrieval_hit": null
+  },
+  {
+    "id": 22,
+    "question": "Explain object oriented programming in Java.",
+    "answerable": false,
+    "answer": "I could not find this information in the provided textbooks.\nSources:",
+    "refused": true,
+    "retrieved_sources": [
+      "Std10_Maths.pdf",
+      "Std12_ChemistryPart2.pdf",
+      "Std9_Science.pdf"
+    ],
+    "citations_valid": true,
+    "retrieval_hit": null
+  },
+  {
+    "id": 23,
+    "question": "Who were the Mughal emperors of India?",
+    "answerable": false,
+    "answer": "I could not find this information in the provided textbooks.\nSources:",
+    "refused": true,
+    "retrieved_sources": [
+      "Std10_Maths.pdf",
+      "Std11_PhysicsPart1.pdf",
+      "Std11_PhysicsPart2.pdf",
+      "Std9_Science.pdf"
+    ],
+    "citations_valid": true,
+    "retrieval_hit": null
+  }
+]

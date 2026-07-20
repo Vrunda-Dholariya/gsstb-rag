@@ -1,0 +1,29 @@
+[
+  { "id": 1,  "question": "What is photosynthesis?",                       "answerable": true,  "expected_sources": ["Std9_Science.pdf", "Std12_ChemistryPart1.pdf"] },
+  { "id": 2,  "question": "State the universal law of gravitation.",       "answerable": true,  "expected_sources": ["Std11_PhysicsPart1.pdf", "Std9_Science.pdf"] },
+  { "id": 3,  "question": "What is Newton's second law of motion?",        "answerable": true,  "expected_sources": ["Std11_PhysicsPart1.pdf"] },
+  { "id": 4,  "question": "What are plant tissues?",                       "answerable": true,  "expected_sources": ["Std9_Science.pdf"] },
+  { "id": 5,  "question": "How is sound produced and how does it travel?", "answerable": true,  "expected_sources": ["Std9_Science.pdf", "Std11_PhysicsPart2.pdf"] },
+
+  { "id": 6,  "question": "What is a quadratic equation?",                 "answerable": true,  "expected_sources": ["Std10_Maths.pdf"] },
+  { "id": 7,  "question": "How is the probability of an event defined?",   "answerable": true,  "expected_sources": ["Std10_Maths.pdf"] },
+  { "id": 8,  "question": "What are trigonometric ratios?",                "answerable": true,  "expected_sources": ["Std10_Maths.pdf"] },
+  { "id": 9,  "question": "What is a polynomial?",                         "answerable": true,  "expected_sources": ["Std10_Maths.pdf"] },
+  { "id": 10, "question": "What is an arithmetic progression?",            "answerable": true,  "expected_sources": ["Std10_Maths.pdf"] },
+
+  { "id": 11, "question": "What is the first law of thermodynamics?",      "answerable": true,  "expected_sources": ["Std11_PhysicsPart2.pdf", "Std12_ChemistryPart1.pdf"] },
+  { "id": 12, "question": "What is simple harmonic motion?",               "answerable": true,  "expected_sources": ["Std11_PhysicsPart2.pdf"] },
+  { "id": 13, "question": "What is the kinetic theory of gases?",          "answerable": true,  "expected_sources": ["Std11_PhysicsPart2.pdf"] },
+
+  { "id": 14, "question": "What is an electrochemical cell?",              "answerable": true,  "expected_sources": ["Std12_ChemistryPart1.pdf"] },
+  { "id": 15, "question": "What are coordination compounds?",              "answerable": true,  "expected_sources": ["Std12_ChemistryPart1.pdf"] },
+  { "id": 16, "question": "What are haloalkanes?",                         "answerable": true,  "expected_sources": ["Std12_ChemistryPart2.pdf"] },
+  { "id": 17, "question": "What are polymers?",                            "answerable": true,  "expected_sources": ["Std12_ChemistryPart2.pdf", "Std12_ChemistryPart1.pdf"] },
+  { "id": 18, "question": "How are alcohols classified?",                  "answerable": true,  "expected_sources": ["Std12_ChemistryPart2.pdf"] },
+
+  { "id": 19, "question": "What is Ohm's Law?",                            "answerable": false, "expected_sources": [] },
+  { "id": 20, "question": "Who won the FIFA World Cup in 2022?",           "answerable": false, "expected_sources": [] },
+  { "id": 21, "question": "What is the capital of France?",                "answerable": false, "expected_sources": [] },
+  { "id": 22, "question": "Explain object oriented programming in Java.",  "answerable": false, "expected_sources": [] },
+  { "id": 23, "question": "Who were the Mughal emperors of India?",        "answerable": false, "expected_sources": [] }
+]
