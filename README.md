@@ -6,7 +6,20 @@ and which **honestly refuses** when the answer is not in the books.
 
 **🔗 Live demo:** _(add your deployed link here)_
 
-![Screenshot](docs/screenshot.png)
+### Grounded answer with page citations and the source passages used
+![Answer with sources](docs/01-answer-with-sources.png)
+
+### Automatic cross-textbook routing — one answer drawing on two books
+![Cross-textbook](docs/02-cross-textbook.png)
+
+### Conversational follow-up — the rewritten standalone query is shown
+![Follow-up](docs/03-follow-up.png)
+
+### Honest refusal — the system does not invent an answer
+![Honest refusal](docs/04-honest-refusal.png)
+
+### Evaluation results
+![Evaluation](docs/05-evaluation.png)
 
 ---
 
