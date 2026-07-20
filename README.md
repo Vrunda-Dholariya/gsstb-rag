@@ -6,8 +6,11 @@ and which **honestly refuses** when the answer is not in the books.
 
 **🔗 Live demo:** _(add your deployed link here)_
 
-### Grounded answer with page citations and the source passages used
-![Answer with sources](docs/01-answer-with-sources.png)
+### Grounded answer with page citations
+![Answer](docs/01-answer-with-sources1.png)
+
+### The exact source passages the answer was based on
+![Source passages](docs/01-answer-with-sources2.png)
 
 ### Automatic cross-textbook routing — one answer drawing on two books
 ![Cross-textbook](docs/02-cross-textbook.png)
